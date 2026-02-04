@@ -1,0 +1,166 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+   
+}
+
+.header {
+    display: grid;
+    height: 55px;
+    grid-column-start: 1;
+    grid-column-end: 5;
+    justify-items: center;
+    align-items: center;
+    color: white;
+}
+
+.sidebar {
+    grid-column-start: 1;
+    grid-column-end: 1;
+    width: 70%;
+    height: 90vh;
+ 
+
+}
+
+.footer {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    width: 100%;
+    outline: 1px solid black;
+    color: white;
+    text-align: center;
+}
+
+
+.header {
+    background-color: #0F172A;
+}
+
+.footer {
+    background-color: #020617;
+}
+
+.sidebar {
+    background-color: #1E293B;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 10px;
+    text-align: center;
+    margin: 0;
+    margin-top: 60px;
+}
+
+.sidebar ul li {
+    padding: 8px 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    color: #E5E7EB;
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    background-color: #38BDF8;
+    color: #020617;
+}
+
+.content {
+    grid-column-start: 2;
+    grid-column-end: 5;
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    gap: 24px;
+    padding: 20px;
+    margin-right: 70px;
+    margin-top: 20px;
+}
+
+
+.cards1,
+.cards2,
+.cards3{
+    background: white;
+    border-radius: 12px;
+    outline: 2px solid black;
+    padding: 16px;
+    height: 540px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+
+.cards1:hover,
+.cards2:hover,
+.cards3:hover {
+    transform: scale(1.02);
+}
+
+.cards1 img,
+.cards2 img,
+.cards3 img {
+    border-radius: 12px;
+    margin-top: 16px;        
+    height: auto;
+}
+
+.cards1 span,
+.cards2 span,
+.cards3 span {
+    display: block;  
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.cards1 p,
+.cards2 p,
+.cards3 p {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.cards1 img,
+.cards2 img,
+.cards3 img {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        display: none;
+    }
+
+    .content {
+        grid-column-start: 1;
+        grid-column-end: 5;
+        grid-template-columns: 1fr;
+        margin-right: 20px;
+    }
+
+    .navbar {
+        grid-column-start: 1;
+        grid-column-end: 5;
+    }
+
+    .footer {
+        grid-column-start: 1;
+        grid-column-end: 5;
+    }
+}
